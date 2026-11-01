@@ -5,7 +5,7 @@ conexao = mysql.connector.connect(
         host="localhost",
         user="root",
         password="",
-        database="bmw"
+        database="BMW"
 )
 
 cursor = conexao.cursor()
@@ -34,7 +34,7 @@ def models(cursor, conexao):
 4: "M4",
 5: "M5",
 6: "M6",
-7: "M8",
+7: "M7",
         }
 
     while True: 
